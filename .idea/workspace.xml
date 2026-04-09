@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bc110f02-bf85-411b-9b5a-f1b0c301a810" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/decorator/SuiteLuxo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/decorator/SuiteLuxo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/test/SuiteComumTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/test/SuiteComumTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/test/SuiteLuxoTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/test/SuiteLuxoTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3C5VYjnbEz6Ydz8483A2m3G7pO0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.SuiteComumTest.executor": "Run",
+    "JUnit.SuiteLuxoTest.deveRetornarPrecoEntregaRefeicao.executor": "Run",
+    "JUnit.SuiteLuxoTest.deveRetornarPrecoSuite.executor": "Run",
+    "JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteArCondicionado.executor": "Run",
+    "JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteHidromassagem.executor": "Run",
+    "JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteLimpeza.executor": "Run",
+    "JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicao.executor": "Run",
+    "JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicaoMaisArCondicionado.executor": "Run",
+    "JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicaoMaisArCondicionadoMaisHidromassagem.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Dev/Java/padroes/Decorator"
+  }
+}]]></component>
+  <component name="RunManager" selected="JUnit.SuiteComumTest">
+    <configuration name="SuiteComumTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Decorator" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.SuiteComumTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SuiteLuxoTest.deveRetornarPrecoSuiteHidromassagem" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Decorator" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.SuiteLuxoTest" />
+      <option name="METHOD_NAME" value="deveRetornarPrecoSuiteHidromassagem" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SuiteLuxoTest.deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicao" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Decorator" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.SuiteLuxoTest" />
+      <option name="METHOD_NAME" value="deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicao" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SuiteLuxoTest.deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicaoMaisArCondicionado" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Decorator" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.SuiteLuxoTest" />
+      <option name="METHOD_NAME" value="deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicaoMaisArCondicionado" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SuiteLuxoTest.deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicaoMaisArCondicionadoMaisHidromassagem" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Decorator" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.test" />
+      <option name="MAIN_CLASS_NAME" value="org.example.test.SuiteLuxoTest" />
+      <option name="METHOD_NAME" value="deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicaoMaisArCondicionadoMaisHidromassagem" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.SuiteComumTest" />
+        <item itemvalue="JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicaoMaisArCondicionadoMaisHidromassagem" />
+        <item itemvalue="JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicaoMaisArCondicionado" />
+        <item itemvalue="JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteLimpezaMaisEntregaRefeicao" />
+        <item itemvalue="JUnit.SuiteLuxoTest.deveRetornarPrecoSuiteHidromassagem" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bc110f02-bf85-411b-9b5a-f1b0c301a810" name="Changes" comment="" />
+      <created>1775675468070</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775675468070</updated>
+    </task>
+    <servers />
+  </component>
+</project>
